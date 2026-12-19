@@ -34,7 +34,7 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-344c3d?style=flat-square&logo=chart.js&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-d8959b?style=flat-square&logo=git&logoColor=white)
 
-(this info is not relevant tho i'm to lazy to update the readme)
+(this info is not relevant tho i'm too lazy to update the readme)
 
 ## — recent projects
 
